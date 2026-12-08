@@ -1,81 +1,29 @@
-<h1 align="center">Hi 👋, I'm Arif Mehmood</h1>
+# Arif Mehmood
 
-<h3 align="center">
-  AI Software Engineer · Full-Stack Developer · Data Scientist
-</h3>
+I’m a senior backend and applied AI engineer in London. I’ve worked in software engineering since 2018, from Java and Spring Boot services for payments to Python and Flutter software for digital health.
 
-<p align="center">
-  Building practical AI applications, cloud services, and software that solves real problems.
-</p>
+[Portfolio and CV](https://arifmehmood16.github.io/) · [LinkedIn](https://www.linkedin.com/in/aarif9516/) · [Email](mailto:arif.work101@gmail.com)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aarif9516/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" />
-  </a>
-  <a href="https://medium.com/@arifmehmood9516">
-    <img src="https://img.shields.io/badge/Medium-Read%20my%20blog-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Read my Medium blog" />
-  </a>
-  <a href="mailto:arif.work101@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Arif" />
-  </a>
-</p>
+## Engineering experience
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arifmehmood16&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+- **BioCare Ltd · AI Engineer.** I built the Flutter app and Python/FastAPI backend for UniqueMe, a production health app, and own its React/TypeScript back office. Moving model calls into recoverable PostgreSQL jobs cut mean recovery time from 30 to 10 minutes. I also built the search tool our nutrition team uses daily to find guidance and check its sources.
+- **Cardiff University · Software Engineer.** I built and ran SevRes for reporting on student mental-health services. Lambda processed files from S3, DynamoDB tracked processing, and Cognito groups controlled access to each institution’s workspace. Staff reviewed submissions in React and explored the results in embedded Kibana dashboards backed by Elasticsearch on EC2. SevRes was live at 10 Welsh institutions when I handed it over. [SevRes at Telyn](https://telyn.wales/projects/sevres)
+- **Confiz · Senior Software Engineer.** On FLOOSS, a consumer payments and microfinance app, I led the migration of part of the monolith into seven Spring Cloud services and ran production support. I reduced p95 latency on the transaction-history API by 15% through query tuning, PostgreSQL indexing and Redis caching. I also built the React portal that support staff used to investigate issues.
 
-<hr />
+Earlier, I wrote test automation at Afiniti, built Java checkout features for Flooid’s retail platform at UWorx Services, and worked on membership and emergency-response software at Grid Systems.
 
-<h2>👨‍💻 About Me</h2>
+## Personal projects
 
-<p>
-  I'm a software engineer with experience across full-stack development,
-  applied AI, data science, and cloud infrastructure. I enjoy taking ideas
-  from an initial prototype through to usable applications, connecting
-  backend services, data, and user interfaces.
-</p>
+- **StockFlow** is a live browser simulation of an inventory system. Trigger a cache stampede, add a read replica or change how inventory is sharded and inspect the consequences. [Try StockFlow](https://arifmehmood16.github.io/stockflow/) · [Source](https://github.com/ArifMehmood16/stockflow)
+- **Codebase Intelligence Assistant** answers questions about a repository with file citations. Its evaluation runner checks whether retrieval found the right files and whether the answer cites them. It runs locally and is in development. [Source](https://github.com/ArifMehmood16/codebase-intelligence-assistant)
+- **Career Intelligence Assistant** matches job requirements to CV evidence. A background worker runs the analysis, and the server checks quotations against the source before it publishes a score. It runs locally and is in development. [Source](https://github.com/ArifMehmood16/career-intelligence-assistant)
+- **RAG Engineering Lab** lets you follow a question through retrieval, ranking and answer checking. It runs in the browser with example data and simulated model responses. [Try the lab](https://rag-engineering-lab.lovable.app/) · [Source](https://github.com/ArifMehmood16/rag-engineering-lab)
 
-<ul>
-  <li>
-    🔭 Working as an <strong>AI Software Engineer</strong> on a KTP project
-    with <strong>Aston University × BioCare Ltd</strong>.
-  </li>
-  <li>
-    🧠 Applying <strong>AI software engineering, machine learning,
-    MLOps, and data science</strong> to practical business problems.
-  </li>
-  <li>
-    🎓 MSc in <strong>Data Science and Analytics</strong> with
-    <strong>Distinction</strong> from Cardiff University.
-  </li>
-  <li>
-    🛠️ Building with <strong>Python, Java, Spring Boot, FastAPI,
-    React, SQL, AWS, and Azure</strong>.
-  </li>
-  <li>
-    🌱 Interested in reliable AI systems, software architecture,
-    developer tools, and open-source collaboration.
-  </li>
-  <li>
-    💬 Ask me about <strong>AI software engineering, data science,
-    machine learning, backend development, cloud services, and MLOps</strong>.
-  </li>
-  <li>
-    📫 Work email:
-    <a href="mailto:a.mehmood@biocare.co.uk">a.mehmood@biocare.co.uk</a>
-  </li>
-  <li>
-    📄 Experience and professional background:
-    <a href="https://www.linkedin.com/in/aarif9516/">LinkedIn</a>
-  </li>
-</ul>
+## Education
 
-<h2>✍️ Latest Medium Posts</h2>
+MSc Data Science and Analytics with Distinction, Cardiff University · BEng Computer Engineering, NUST · AWS Certified Cloud Practitioner
 
-<p>
-  Writing about practical AI, software engineering, data science,
-  and lessons from building applications.
-</p>
+## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
 <p><a href="https://arifmehmood9516.medium.com/would-you-ship-this-search-change-6e347f62421b?source=rss-4030750749a2------2"><strong>Would You Ship This Search Change?</strong></a><br /><sub>19 Nov 2026</sub></p>
@@ -86,186 +34,4 @@
 
 <!-- BLOG-POST-LIST:END -->
 
-<p>
-  <a href="https://medium.com/@arifmehmood9516">
-    <strong>Browse all articles →</strong>
-  </a>
-</p>
-
-<h2>🚀 Live Demos</h2>
-
-<h3>🧩 StockFlow — Distributed Systems Simulator</h3>
-
-<p>
-  An interactive, browser-based system-design playground. Explore how
-  caching, read replicas, sharding, and failure recovery affect an
-  evolving architecture. Create bottlenecks, apply solutions, and
-  discover the trade-offs behind each change.
-</p>
-
-<p>
-  Built as an educational simulation: throughput figures are modelled
-  examples, rather than production benchmarks.
-</p>
-
-<p>
-  <a href="https://arifmehmood16.github.io/stockflow/">
-    <strong>Launch demo →</strong>
-  </a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/ArifMehmood16/stockflow">
-    View source code
-  </a>
-</p>
-
-<h3>📅 Employee Scheduling</h3>
-
-<p>
-  Explore my employee scheduling application demo.
-</p>
-
-<p>
-  <a href="https://employee-sch-am.lovable.app">
-    <strong>Launch demo →</strong>
-  </a>
-</p>
-
-<h2>🏗️ Research &amp; Software Projects</h2>
-
-<h3>🌟 MetaphorShare — Cardiff University NLP</h3>
-
-<p>
-  A web application supporting metaphor research and collaboration
-  within the natural language processing community.
-</p>
-
-<ul>
-  <li>Share datasets and collaborate with other researchers.</li>
-  <li>Label datasets using an integrated annotation tool.</li>
-</ul>
-
-<p>
-  <a href="https://www.metaphorshare.com/">
-    <strong>Explore MetaphorShare →</strong>
-  </a>
-</p>
-
-<h3>🚆 Trafred</h3>
-
-<p>
-  A transport reporting tool developed for the
-  <strong>Welsh Government Transport Department</strong>.
-</p>
-
-<ul>
-  <li>
-    Provides reporting based on a data model designed by
-    Cardiff University academics.
-  </li>
-  <li>Funded by the Green Alliance Project.</li>
-</ul>
-
-<p>
-  <a href="https://trafred.cardiff.ac.uk/">
-    <strong>Explore Trafred →</strong>
-  </a>
-</p>
-
-<h3>💼 SevRes 5</h3>
-
-<p>
-  A full-stack platform supporting data submission, ETL workflows,
-  and reporting.
-</p>
-
-<ul>
-  <li>
-    <strong>Frontend:</strong> React application for data submission
-    and reporting.
-  </li>
-  <li>
-    <strong>Backend:</strong> AWS services including Lambda,
-    API Gateway, and Elasticsearch.
-  </li>
-</ul>
-
-<p>
-  <a href="https://telyn.wales/projects/sevres">
-    <strong>Explore SevRes →</strong>
-  </a>
-</p>
-
-<h3>🔒 SecMoF — Security Modelling Framework</h3>
-
-<p>
-  An open-source dependency modelling tool for cybersecurity
-  professionals and education.
-</p>
-
-<ul>
-  <li>
-    Models systems and precautionary measures using playbooks
-    and dependency models.
-  </li>
-  <li>
-    Used in the MSc Cyber Security programme at Cardiff University.
-  </li>
-</ul>
-
-<p>
-  <a href="https://github.com/CardiffUniCOMSC/SecMoF">
-    <strong>Explore the repository →</strong>
-  </a>
-</p>
-
-<h2>🛠️ Languages &amp; Tools</h2>
-
-<table>
-  <tr>
-    <th align="left">Area</th>
-    <th align="left">Technologies</th>
-  </tr>
-  <tr>
-    <td><strong>Languages</strong></td>
-    <td>Python · Java · JavaScript · TypeScript · SQL</td>
-  </tr>
-  <tr>
-    <td><strong>Backend &amp; APIs</strong></td>
-    <td>FastAPI · Spring Boot · Spring Cloud</td>
-  </tr>
-  <tr>
-    <td><strong>Frontend</strong></td>
-    <td>React · HTML · CSS</td>
-  </tr>
-  <tr>
-    <td><strong>AI &amp; Data Science</strong></td>
-    <td>pandas · scikit-learn · PyTorch · TensorFlow · Seaborn</td>
-  </tr>
-  <tr>
-    <td><strong>Databases &amp; Search</strong></td>
-    <td>PostgreSQL · MySQL · Elasticsearch</td>
-  </tr>
-  <tr>
-    <td><strong>Cloud &amp; DevOps</strong></td>
-    <td>AWS · Azure · Docker · Git · GitHub Actions · Linux</td>
-  </tr>
-</table>
-
-<h2>🤝 Connect With Me</h2>
-
-<p>
-  Interested in practical AI, research software, or building useful
-  products? Let's connect.
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/aarif9516/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://medium.com/@arifmehmood9516">Medium</a>
-  &nbsp;·&nbsp;
-  <a href="https://twitter.com/arifmehmood9516">X / Twitter</a>
-  &nbsp;·&nbsp;
-  <a href="https://leetcode.com/arifmehmood9516/">LeetCode</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:arif.work101@gmail.com">Email</a>
-</p>
+[More articles on Medium](https://medium.com/@arifmehmood9516)
